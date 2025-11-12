@@ -1,0 +1,3 @@
+https://apis.scrimba.com/deckofcards/api/deck/new/shuffle/
+
+https://apis.scrimba.com/deckofcards/api/deck/deckId/draw/?count=2
